@@ -1,0 +1,11 @@
+student_id,name,math_grade,physics_grade,chemistry_grade,biology_grade,literature_grade,attendance,assignments_completed
+STU0001,Student 1,85,78,82,90,75,0.95,18
+STU0002,Student 2,72,65,70,68,80,0.88,15
+STU0003,Student 3,90,92,88,85,78,0.98,20
+STU0004,Student 4,55,48,52,60,65,0.72,10
+STU0005,Student 5,78,80,75,72,85,0.90,17
+STU0006,Student 6,45,42,50,55,48,0.65,8
+STU0007,Student 7,88,85,90,82,88,0.94,19
+STU0008,Student 8,62,58,65,70,72,0.80,12
+STU0009,Student 9,95,98,92,88,90,0.99,20
+STU0010,Student 10,40,35,45,42,55,0.60,6
